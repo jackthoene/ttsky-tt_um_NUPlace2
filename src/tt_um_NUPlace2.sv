@@ -1,4 +1,4 @@
-module tt_um_top (
+module tt_um_NUPlace2 (
     input  logic [7:0] ui_in,    // Dedicated inputs
     output logic [7:0] uo_out,   // Dedicated outputs
     input  logic [7:0] uio_in,   // IOs: Input path

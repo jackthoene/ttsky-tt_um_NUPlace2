@@ -6,7 +6,7 @@ SIM ?= icarus
 FST ?= -fst # Use more efficient FST format
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(PWD)/../src
-PROJECT_SOURCES = tt_um_top.sv top.sv FSM.sv spi_master_mode0.sv
+PROJECT_SOURCES = tt_um_NUPlace2.sv top.sv FSM.sv spi_master_mode0.sv
 
 ifneq ($(GATES),yes)
 
